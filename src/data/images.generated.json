@@ -1,0 +1,242 @@
+{
+  "school/building-front": {
+    "src": "/images/school/building-front.webp",
+    "width": 1489,
+    "height": 1024,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQAgCdASoQAAsAA4BaJQBOgMWl37LyvCasuAAA/NlkVs8r+P55mBi44ulyeqUiVvSRjUYOsPBTCtLNljQySJK2b/9S7scptt9iOydEhq4ebjQ1z5RiqZ825h/gAA=="
+  },
+  "school/building-entrance": {
+    "src": "/images/school/building-entrance.webp",
+    "width": 1536,
+    "height": 1024,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAsAA4BaJQBOgCKVUI6mFAD+yO9KxMGFmJoMTfN2r+/vpMSMJH8jW2N504juVV7wZS81MRKf77r3V/up0ILrh5vhLGPAeL2AAA=="
+  },
+  "school/campus-lawn": {
+    "src": "/images/school/campus-lawn.webp",
+    "width": 2000,
+    "height": 1380,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJYwCdAEfO+LBAGsAAPyNKkc8s5+jvSL+CQ14d/KfIPSk64rFDWJSFarsgfs+UGOaj0R3cs8vLXv3Y7nae2p6GLDm6xMTsi3eWyMwAAA="
+  },
+  "school/school-buses": {
+    "src": "/images/school/school-buses.webp",
+    "width": 2000,
+    "height": 1289,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAoAA4BaJQBdgCIhDJ4rpbgA/vPvSOyD4m7qQ9qUyYF6aahj5xMzan5o9QPidzArQShsGs0E+1vF9tCqDiRZOWHdRIAA"
+  },
+  "facilities/classroom-primary": {
+    "src": "/images/facilities/classroom-primary.webp",
+    "width": 2000,
+    "height": 1380,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJZACdAEQL+mAW04gAP6YJTVZQ4uuFDfEB4BYTRZBidRvhbeNCIRdwMQf/KjhfujlYizqSv/m6zM9eVgsxlYiDgcyh4Q8wIwgcQbZxpssAAAA"
+  },
+  "facilities/classroom-primary-2": {
+    "src": "/images/facilities/classroom-primary-2.webp",
+    "width": 2000,
+    "height": 1380,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJZACdAD0Sino0QpwAP7I5xkEmSVmmXrZJBNNW3KPQOpRtWXDDR6MfLfjnKioIDF/6z6xRKijoEFp9K4hE8uZFNg04EYQOINxE77RAAA="
+  },
+  "facilities/classroom-middle": {
+    "src": "/images/facilities/classroom-middle.webp",
+    "width": 2000,
+    "height": 1380,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJbACdAEQTnuANHMAAP7npnFEhMIKJl/ErI69mGXMUvMwmoXHUVwUP1IJFDpeAm64VJS3pZr74suOb+BUdbGgVwdEW38Hq9AAAA=="
+  },
+  "facilities/classroom-middle-2": {
+    "src": "/images/facilities/classroom-middle-2.webp",
+    "width": 2000,
+    "height": 1380,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJbACdAEVV4lqbieAAP7npnIKytrojkGCmXcfimcMdymVb3mViIrNO5SF5MPDgt8unR1kO32vsdu9OcPXl2x1/cttg3wer0AAAA=="
+  },
+  "facilities/classroom-upper": {
+    "src": "/images/facilities/classroom-upper.webp",
+    "width": 2000,
+    "height": 1380,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoQAAsAA4BaJbACdACyjw4gAP371PIKccQ/Ln3NXAWQ+zKGf9a1NO9yxjKZsLtiHZzQX4SJudZT8k9eXtVMT4eBEZOAAA=="
+  },
+  "facilities/classroom-upper-2": {
+    "src": "/images/facilities/classroom-upper-2.webp",
+    "width": 2000,
+    "height": 1380,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAsAA4BaJbACdAEfgPWPCaSgAP7FU+G1jvs+B+jfPK+HfbvxIpRDFqO1R1s5gfb3bQ/Qi8nMS1y7ybUeJd0+Jy27cX4RoAA="
+  },
+  "facilities/classroom-secondary": {
+    "src": "/images/facilities/classroom-secondary.webp",
+    "width": 2000,
+    "height": 1380,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJZQCdAEU1+3bt0MAAP7q7N46IZ5KkpsBV/zfeQiowWxTrjyQxAfWhqs1K9iQWPhdZYhV8UDQ9h7eLXeFatqYAyP1nOPAAAA="
+  },
+  "facilities/classroom-secondary-2": {
+    "src": "/images/facilities/classroom-secondary-2.webp",
+    "width": 2000,
+    "height": 1380,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAAsAA4BaJQBWACHw97nqTet4AAD+78ZkqJZ7jk1ZjsivO2HJH4wvDoNukLqbshM6LfHgUkFEhQssS6HO+n9HWqaAAA=="
+  },
+  "facilities/smart-classroom": {
+    "src": "/images/facilities/smart-classroom.webp",
+    "width": 2000,
+    "height": 1380,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAsAA4BaJYwCdAEG2WYTYAD+Pai1OUbihFJeZDslsPzGVz3W2189zySd5lyGDz0eBMskU6hlvE1NSOi2jfBdRGSeWoR0B/zxwAAA"
+  },
+  "activities/archery": {
+    "src": "/images/activities/archery.webp",
+    "width": 1500,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAQCdASoMABAAA4BaJbACdAEOungAAP5bftYtJGWqyb2B+sNQBeBe18huS++dDYoU5WSoR5ErdC+1KWdAk34cK1aH1+QCLLplnv5P9veMq+d+I9UAAA=="
+  },
+  "activities/archery-karate": {
+    "src": "/images/activities/archery-karate.webp",
+    "width": 1500,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMABAAA4BaJbACdAEOu+LY8AD+36fe8/THV8+6zP55hqHaVLUMrc5iiq70wmKAHk54X1fBAbdk2k9xThh4kDdl/zL/eGtVgAAAAA=="
+  },
+  "activities/karate-team": {
+    "src": "/images/activities/karate-team.webp",
+    "width": 1280,
+    "height": 960,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAwAA4BaJbACdAERAo+3nOAA/ufjBq7A4ImjhTauirdbno0OpDWjlBg9Z1SKZCvKWdsGv6Gd/T6d4lYvvjSNCff9m3fFIq3mhY4etn6MAAAA"
+  },
+  "activities/karate-practice": {
+    "src": "/images/activities/karate-practice.webp",
+    "width": 1500,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoMABAAA4BaJbACdGuAAszabvYIAAD+1HpUj4mcDUrUMEhkqaFO5/9aHmg9eZ0I1ZnvZSt0D3KyQ4ThfV/AOsbz/ffcN17L1Drxcu2oAAA="
+  },
+  "activities/karate-stance": {
+    "src": "/images/activities/karate-stance.webp",
+    "width": 1500,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoMABAAA4BaJbACdAEPEHlb9EIAAP6yESRJxtIcN1Fm19rZQWBAF6C3cXIpJSdCw5svOGQ11pBSchEhQbvPzkkVEuLyiLtEDbWNuYkmxKePpecHrizSC8RAAAA="
+  },
+  "activities/volleyball-team": {
+    "src": "/images/activities/volleyball-team.webp",
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAwAA4BaJbACdACynquCmAAA4Cln4oJqkBUahqq4Re2FvOQPy9QD3vvwfPH7zpTdd1Ndn+BGHoPBNpcPmfr5CsI+CBoBIDy9ZMX1K16KYwYk5qqoxgAA"
+  },
+  "activities/volleyball-team-2": {
+    "src": "/images/activities/volleyball-team-2.webp",
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABwAgCdASoQAAwAA4BaJYgCdGuAAsp6fk2z+oaAAPzgGQeI19EYRrIDDVmwTOo4RfQVkgRjiVTQQBvHL+iiEui9I9JECCzi+8RtOgaZGIbllocI1wAAAA=="
+  },
+  "activities/sports-group": {
+    "src": "/images/activities/sports-group.webp",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAQCdASoQAAwAA4BaJZACdAD8kHeEQAD2pdAFDStTKK/MSno/Z570ywlHg5unlFIirFV1dYwPwqBFdRGyE3mk/2jpmJwFCg6lkXTS1k29vdNFd7d8rcaHosns5FBi/jBQoxq6Xw/gLEEabRs+bcAA"
+  },
+  "activities/girls-team": {
+    "src": "/images/activities/girls-team.webp",
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAwAA4BaJQBOgCKeu+YTqwAA/uF8FxI5ijxz8zbjlVfKIDmh0ddrOgUNsaGTYB3ZPcuw0qnNd9O55gAmrBMCe8jl0LqCWvCjmW/E+Z7uQLwkzowKHsam2BYAAA=="
+  },
+  "activities/boys-team": {
+    "src": "/images/activities/boys-team.webp",
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAwAA4BaJaACdAEUhROtfDRAAP62DYRHnYxY2b70KYGh4RLi+jrtxhVz6hb0aED702XZ/6f5HxKbgHV5+azC8prEFkebEkChFJywNsERFlbelnS719wA"
+  },
+  "activities/award-ceremony": {
+    "src": "/images/activities/award-ceremony.webp",
+    "width": 1280,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQAgCdASoNABAAA4BaJaACdAYv/yIxvaDWiAAA/vBJ2ZygOD12JqLFx3KpG1p9GWYXfMVrx30JVNfUh6KKOP24fq324BkV9ThvaohcM5JOB9baEbefv4pvrIwKhBfnYePBTjVsE4KrGVN5Ne8CiFkuuqxT2+47wAA="
+  },
+  "achievements/dlss-group": {
+    "src": "/images/achievements/dlss-group.webp",
+    "width": 1600,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoNABAAA4BaJZgCdH8AEC8ihvIAAP7iG45UBl241uq3mjg/Z+0nFjqd846vjQYaOWVuZkUaOCoMhBmgo+L6zCn9crqM1ntTm385QpXUc30JXNhOgAA="
+  },
+  "achievements/elocution-first-prize": {
+    "src": "/images/achievements/elocution-first-prize.webp",
+    "width": 1024,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABQAgCdASoLABAAA4BaJbACdDBUSIoLeeUYnwAA/tb+v7AudZtuiXjVo57f15HjqegzdHHztCyIGbV0N6Ut6yPK2oU1hvuCmejW/66HQQ3eE72SakF1fzIChiMuGEJwrZSJUq/UjN7YYLZ5KZ5MWWhEoGSOFoaSjPMmQkOAAAA="
+  },
+  "achievements/science-press-1": {
+    "src": "/images/achievements/science-press-1.webp",
+    "width": 827,
+    "height": 1373,
+    "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoKABAAA4BaJZwAAuWtGnmAAP7rMLi3+nld8iSS7NqjIq7ok5bXqtK2bZm4brDKECb90GUFAAA="
+  },
+  "achievements/science-press-2": {
+    "src": "/images/achievements/science-press-2.webp",
+    "width": 712,
+    "height": 1599,
+    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoHABAAA4BaJZQCdAD0slTFRrgA/teIJFFaQ2R+AKYxceb3dj9MVRKTsthBRaXK3a21tQAA"
+  },
+  "achievements/dlss-poster-01": {
+    "src": "/images/achievements/dlss-poster-01.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQAgCdASoLABAAA4BaJbACdAYxj2ZK6y84YNgA/vBKMoGswCrXhcZWa9NjohG4KxLe88lc02iBH+ILmhPyBPYEVJ6LlLap10Jp/IeU/k0Hj+MB4S6nKQyYwWw8sXamrrvt/FZj7711X8HJllL9xtKmVVlkA/WlFuMNIAAA"
+  },
+  "achievements/dlss-poster-02": {
+    "src": "/images/achievements/dlss-poster-02.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQAgCdASoLABAAA4BaJbACdADzxwMKOMAAAP7wSjKJWpypyMoCWfR8pO8H2nXvV2bpzr7wxO09u5SL3YGAPAZhmTZ2xtCmsLgxrxtL/KB5gXvIcJp13R7MdYYX9RRADfxWY++9dV/ByZZU6/d1rY1bCtg+FcQosgAAAA=="
+  },
+  "achievements/dlss-poster-03": {
+    "src": "/images/achievements/dlss-poster-03.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAQCdASoLABAAA4BaJbACdAEegNj2CgAA/vBKMolaZhy4x+Irz5pSaAUzirUozP8zIdem5Qym1p9ZZQ+u1CDhRU/AxJOJxFtdg9y0wDs9axQbcTu4dwHdo0maUVxvaM52kffeuq/g5Msqdfu60HgLj/lWNmJIAAA="
+  },
+  "achievements/dlss-poster-04": {
+    "src": "/images/achievements/dlss-poster-04.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADQAQCdASoLABAAA4BaJbACdADzv1nNAAD+8EoyiVqcqcjKAln0fKTvB9p171dm6fETzKArZOnwVVI3wuZBppuVtPRwaaPWlHQBaEBZU+gT5txPCosTA9mOsML+84gBv4rMffeuq/g5Mszm/3dZUB9TfldeUEPAAAA="
+  },
+  "achievements/dlss-poster-05": {
+    "src": "/images/achievements/dlss-poster-05.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQAgCdASoLABAAA4BaJbACdADzxwE6ixlgAP7wSjKJWpypyMoCWfR8pO8H2nXvV2bp3oUBIxzlFGBAfDxnbemRtrx2D5V92aQXcI0RDK+X2NJ0I7ts6WcNSilZrU9jO/0vAMfwcmWVOv3daxQ2X/fK68oIeAAA"
+  },
+  "achievements/dlss-poster-06": {
+    "src": "/images/achievements/dlss-poster-06.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAQCdASoLABAAA4BaJbACdAD0X/xLhgAA/vBKMolanKnIygJZ9Hyk7wfade9XZunzmqS5F5E4CIgwaup6X9uEJmHBra6K6xemADPStipS6F7kVf/yg6mxtG2KfbcLu3n+l4Bj+Dkyyp1+7rQeAuP+V1aLCSAA"
+  },
+  "achievements/dlss-poster-07": {
+    "src": "/images/achievements/dlss-poster-07.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQAgCdASoLABAAA4BaJbACdAD0WqtsnIWAAP7wSjKJWpypyMoCWfR8pO8H2nXvV2bp3oQrJ8usMe7cZ8b0eym4G5ky40xhe1cLKughAWVPnTOtjSd7isdHsx1hhf3nEAN/FZj7711X8HJllTr93WtDwFx/yrGzEkAAAA=="
+  },
+  "achievements/dlss-poster-08": {
+    "src": "/images/achievements/dlss-poster-08.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQAgCdASoLABAAA4BaJbACdAEegm4/ZmU/bAAA/vBKMolaZeuVhtLd3DeIEey6lv0y6VRADNjLgnjoGGtw5RyyRKBoq7w42KFJPN4DcpwMdMisBRY0iX6e1BfIuh138VmPvvXVfwcmWZzf7utZIWQ38X75VjZiSAA="
+  },
+  "achievements/dlss-poster-09": {
+    "src": "/images/achievements/dlss-poster-09.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQAgCdASoLABAAA4BaJbACdAEegNwT+5/AAP7wSjKJWmYcuMfiK88cBtPePQfCbIIr7VY1PJ1RbUbKlOS1lyFIOyG3rX7Y1J69y8wekN99jsVp7PUEP8gJL0xmDr+nlSd1PYzv9LwDH8HJllTr93WtjVsK9e+VpNnoGkAA"
+  },
+  "achievements/dlss-poster-10": {
+    "src": "/images/achievements/dlss-poster-10.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQAgCdASoLABAAA4BaJbACdAYv/kplP+eX+AAA/vBKMoC0Aeu6liJKlZl72dIqRju3d9rdxfrQUegg5n+/3x3l+zYI5W2cX14weWunAZuS+2ym6lyd342tNq96x3/cO/isx9966r+Dkyyp1+7rWKGy/75XXlBDwAA="
+  },
+  "achievements/dlss-poster-11": {
+    "src": "/images/achievements/dlss-poster-11.webp",
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQAgCdASoLABAAA4BaJbACdAEegcgKcyAAAP7wSjKJWmXrlYbS3dw9FpFSMtcDtv28Nq1SKbeVgk0frcVPZTL6p/Wnr3qZvEgQ617KsYO/aY/PUEP8gJL0xmDr+hdiKHW4rMffeuq/g5Msqdfu61sathWwfCuIUWQAAA=="
+  },
+  "logo/logo": {
+    "src": "/images/logo/logo.webp",
+    "width": 498,
+    "height": 331,
+    "blurDataURL": ""
+  }
+}

@@ -37,7 +37,7 @@ export default function FacilitiesPage() {
       />
 
       {/* Quick index */}
-      <nav aria-label="Facilities" className="sticky top-[5.25rem] z-30 border-y border-line bg-ivory/85 backdrop-blur-lg">
+      <nav aria-label="Facilities" className="sticky top-[5.75rem] z-30 sm:top-[7.5rem] border-y border-line bg-ivory/85 backdrop-blur-lg">
         <ul className="container-x no-scrollbar flex gap-2 overflow-x-auto py-3">
           {facilities.map((f) => (
             <li key={f.key} className="shrink-0">
@@ -53,7 +53,7 @@ export default function FacilitiesPage() {
         {facilities.map((f, i) => {
           const extra = (EXTRA as Record<string, readonly ReturnType<typeof img>[]>)[f.key] ?? [];
           return (
-            <section key={f.key} id={f.key} aria-labelledby={`${f.key}-title`} className="section-y scroll-mt-40 border-b border-line last:border-0">
+            <section key={f.key} id={f.key} aria-labelledby={`${f.key}-title`} className="section-y scroll-mt-20 border-b sm:scroll-mt-28 border-line last:border-0">
               <div className="container-x grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
                 <Reveal className={`lg:col-span-5 ${i % 2 ? "lg:order-2" : ""}`}>
                   <span className="font-display text-sm font-bold tracking-widest text-royal">0{i + 1} / 0{facilities.length}</span>

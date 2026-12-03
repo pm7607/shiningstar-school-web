@@ -154,3 +154,19 @@ If the site will use a different domain, update `url` in `src/data/site.ts` so t
 - **Student names** appear on the achievement posters exactly as the school published them.
 
 </details>
+
+## Adding gallery photos (no code changes)
+
+Put photos into a folder inside `public/photos/` and they appear on the Gallery page automatically:
+
+| Folder | Gallery category |
+| --- | --- |
+| `public/photos/campus/` | Campus |
+| `public/photos/classrooms/` | Classrooms |
+| `public/photos/sports-activities/` | Sports & Activities |
+| `public/photos/achievements/` | Achievements |
+| `public/photos/<any-new-folder>/` | New category, e.g. `annual-day-2026` → "Annual Day 2026" |
+
+- Formats: `.jpg`, `.jpeg`, `.png`, `.webp`, `.avif`. Size, rotation and blur preview are detected automatically.
+- New photos are shown first. A descriptive file name (`annual-day-dance.jpg`) becomes the caption.
+- Locally (`npm run dev`) just refresh the page. On the live site, the photos appear after the next deploy (push to GitHub).

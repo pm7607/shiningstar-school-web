@@ -16,7 +16,10 @@ export type SchoolImage = {
   alt: string;
 };
 
-export type GalleryCategory = "Campus" | "Classrooms" | "Sports & Activities" | "Achievements";
+/** Built-in categories; folders in public/photos/ can add more (see uploaded-photos.ts). */
+export type GalleryCategory = "Campus" | "Classrooms" | "Sports & Activities" | "Achievements" | (string & {});
+
+export type GalleryItem = Omit<SchoolImage, "id"> & { id: string; category: GalleryCategory };
 
 const ALT: Record<ImageId, string> = {
   "school/building-front": "Front view of the Shining Star School building with the school logo above the entrance",
@@ -109,7 +112,7 @@ GALLERY.forEach((entry, i) => {
 });
 POSTERS.forEach((id) => MIXED.push([id, "Achievements"]));
 
-export const gallery = MIXED.map(([id, category]) => ({ ...img(id), category }));
+export const gallery: GalleryItem[] = MIXED.map(([id, category]) => ({ ...img(id), category }));
 export const galleryCategories: GalleryCategory[] = ["Campus", "Classrooms", "Sports & Activities", "Achievements"];
 
 export const dlssPosters = Array.from({ length: 11 }, (_, i) =>

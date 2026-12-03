@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { gallery, galleryCategories } from "@/data/assets";
+import { getUploadedPhotos } from "@/data/uploaded-photos";
 import { GalleryGrid } from "@/components/gallery/GalleryGrid";
 import { Reveal } from "@/components/ui/Reveal";
 import { Accent } from "@/components/ui/SectionHeading";
@@ -10,7 +11,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "/gallery" },
 };
 
-export default function GalleryPage() {
+export default async function GalleryPage() {
+  // New uploads (public/photos/<category>/) first, then the curated set.
+  const uploaded = await getUploadedPhotos();
+  const items = [...uploaded, ...gallery];
+  const categories = [...galleryCategories, ...new Set(uploaded.map((u) => u.category))].filter((c, i, all) => all.indexOf(c) === i);
   return (
     <>
       <header className="relative overflow-hidden bg-ivory pt-32 pb-10 sm:pt-40">
@@ -30,7 +35,7 @@ export default function GalleryPage() {
       </header>
       <section aria-label="Photo gallery" className="bg-ivory pb-24 sm:pb-32">
         <div className="container-x">
-          <GalleryGrid items={gallery} categories={galleryCategories} />
+          <GalleryGrid items={items} categories={categories} />
         </div>
       </section>
     </>

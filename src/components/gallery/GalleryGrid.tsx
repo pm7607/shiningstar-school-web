@@ -4,9 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
-import type { GalleryCategory, SchoolImage } from "@/data/assets";
-
-type Item = SchoolImage & { category: GalleryCategory };
+import type { GalleryCategory, GalleryItem as Item } from "@/data/assets";
 
 export function GalleryGrid({ items, categories }: { items: Item[]; categories: GalleryCategory[] }) {
   const [filter, setFilter] = useState<GalleryCategory | "All">("All");
